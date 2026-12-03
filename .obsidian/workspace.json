@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-Daily-Digest/2026/2026-11/2026-11-27-AI-Digest.md",
+                "file": "01-Daily-Digest/2026/2026-12/2026-12-02-AI-Digest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-27-AI-Digest"
+              "title": "2026-12-02-AI-Digest"
             }
           }
         ]
@@ -190,14 +190,20 @@
   },
   "active": "fe3e2563b8d6b439",
   "lastOpenFiles": [
+    "04-Engineering-Practices/智能体上下文无损压缩与 KV Cache 保活架构：基于 Headroom 的 ContentRouter、Live-Zone 前缀锁定与 CCR 按需召回实战.md",
+    "04-Engineering-Practices/企业级高并发 AI 与 MCP 统一网关架构：基于 Bifrost 的亚毫秒路由、Virtual Key 预算治理与 MCP Code Mode 实战.md",
+    "03-Tools-and-Projects/Agents/Headroom.md",
+    "03-Tools-and-Projects/Inference/Bifrost.md",
+    "01-Daily-Digest/2026/2026-12/2026-12-03-AI-Digest.md",
+    "01-Daily-Digest/2026/2026-12/2026-12-01-AI-Digest.md",
+    "01-Daily-Digest/2026/2026-11/2026-11-30-AI-Digest.md",
+    "01-Daily-Digest/2026/2026-11/2026-11-27-AI-Digest.md",
     "04-Engineering-Practices/无视觉高确定性桌面智能体架构：基于 Vercel Agent-Desktop 的 OS 无障碍树解析、Ref 快照契约与 Stale-Ref 防错实战.md",
     "04-Engineering-Practices/消费级硬件运行万亿级 MoE 大模型：基于 Colibri 的 VRAM-RAM-NVMe 三级分层流式卸载与 MLA 持久化实战.md",
     "03-Tools-and-Projects/Agents/Agent-Desktop.md",
     "03-Tools-and-Projects/Inference/Colibri.md",
     "01-Daily-Digest/2026/2026-12/2026-12-02-AI-Digest.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-30-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-25-AI-Digest.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-27-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-20-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-24-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-26-AI-Digest.md",
@@ -210,12 +216,6 @@
     "03-Tools-and-Projects/Agents/Stagehand.md",
     "03-Tools-and-Projects/Inference/Mooncake.md",
     "03-Tools-and-Projects/Evaluation-and-Ops/Langfuse.md",
-    "03-Tools-and-Projects/Agents/Open-WebUI.md",
-    "03-Tools-and-Projects/Agents/Dify.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-06-AI-Digest.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-04-AI-Digest.md",
-    "03-Tools-and-Projects/Agents/Pi-Agent.md",
-    "04-Engineering-Practices/企业级统一智能体底座：基于 Meta Llama-Stack 的标准化 API 编排与跨端混合运行时实战.md",
     "未命名.canvas",
     "03-Tools-and-Projects/Evaluation-and-Ops",
     "03-Tools-and-Projects/RAG-and-Data",
