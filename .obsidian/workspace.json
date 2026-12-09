@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-Daily-Digest/2026/2026-12/2026-12-03-AI-Digest.md",
+                "file": "01-Daily-Digest/2026/2026-12/2026-12-04-AI-Digest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-03-AI-Digest"
+              "title": "2026-12-04-AI-Digest"
             }
           }
         ]
@@ -190,12 +190,12 @@
   },
   "active": "fe3e2563b8d6b439",
   "lastOpenFiles": [
+    "01-Daily-Digest/2026/2026-12/2026-12-03-AI-Digest.md",
     "01-Daily-Digest/2026/2026-12/2026-12-02-AI-Digest.md",
     "04-Engineering-Practices/智能体上下文无损压缩与 KV Cache 保活架构：基于 Headroom 的 ContentRouter、Live-Zone 前缀锁定与 CCR 按需召回实战.md",
     "04-Engineering-Practices/企业级高并发 AI 与 MCP 统一网关架构：基于 Bifrost 的亚毫秒路由、Virtual Key 预算治理与 MCP Code Mode 实战.md",
     "03-Tools-and-Projects/Agents/Headroom.md",
     "03-Tools-and-Projects/Inference/Bifrost.md",
-    "01-Daily-Digest/2026/2026-12/2026-12-03-AI-Digest.md",
     "01-Daily-Digest/2026/2026-12/2026-12-01-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-30-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-27-AI-Digest.md",
