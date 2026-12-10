@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-Daily-Digest/2026/2026-12/2026-12-04-AI-Digest.md",
+                "file": "01-Daily-Digest/2026/2026-12/2026-12-09-AI-Digest.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-04-AI-Digest"
+              "title": "2026-12-09-AI-Digest"
             }
           }
         ]
@@ -190,6 +190,14 @@
   },
   "active": "fe3e2563b8d6b439",
   "lastOpenFiles": [
+    "01-Daily-Digest/2026/2026-12/2026-12-10-AI-Digest.md",
+    "04-Engineering-Practices/块扩散并行投机解码推理加速架构：基于 DFlash 与 SGLang 的单步多 Token 块生成与无损高吞吐部署实战.md",
+    "04-Engineering-Practices/插件化智能体运行时与三协议协同架构：基于 DeepSeek Harness 的 Cordis 动态热插拔、MCP-LSP-ACP 接入与 Patch 层配置实战.md",
+    "03-Tools-and-Projects/Inference/DFlash.md",
+    "03-Tools-and-Projects/Agents/ICM-Architect.md",
+    "03-Tools-and-Projects/Agents/OpenUI.md",
+    "03-Tools-and-Projects/Agents/DeepSeek-Harness.md",
+    "01-Daily-Digest/2026/2026-12/2026-12-04-AI-Digest.md",
     "01-Daily-Digest/2026/2026-12/2026-12-03-AI-Digest.md",
     "01-Daily-Digest/2026/2026-12/2026-12-02-AI-Digest.md",
     "04-Engineering-Practices/智能体上下文无损压缩与 KV Cache 保活架构：基于 Headroom 的 ContentRouter、Live-Zone 前缀锁定与 CCR 按需召回实战.md",
@@ -208,14 +216,6 @@
     "01-Daily-Digest/2026/2026-11/2026-11-24-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-26-AI-Digest.md",
     "01-Daily-Digest/2026/2026-11/2026-11-13-AI-Digest.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-17-AI-Digest.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-18-AI-Digest.md",
-    "03-Tools-and-Projects/Evaluation-and-Ops/Ragas.md",
-    "04-Engineering-Practices/生产级 Web 智能体自动化架构：基于 Stagehand 的 AI 原语编排、Zod 强类型自适应抽取与 DOM 自愈容错实战.md",
-    "04-Engineering-Practices/大规模长文本大模型解耦推理架构：基于 Mooncake 的 Prefill-Decode 异构分离、多级 KV Cache 池化与 RDMA 零拷贝传输实战.md",
-    "03-Tools-and-Projects/Agents/Stagehand.md",
-    "03-Tools-and-Projects/Inference/Mooncake.md",
-    "03-Tools-and-Projects/Evaluation-and-Ops/Langfuse.md",
     "未命名.canvas",
     "03-Tools-and-Projects/Evaluation-and-Ops",
     "03-Tools-and-Projects/RAG-and-Data",
