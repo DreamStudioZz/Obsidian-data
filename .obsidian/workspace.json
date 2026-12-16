@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01-Daily-Digest/2026/2026-12/2026-12-11-AI-Digest.md",
+                "file": "00-Home/000-AI-Index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-11-AI-Digest"
+              "title": "000-AI-Index"
+            }
+          },
+          {
+            "id": "669f83a8d4627010",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03-Tools-and-Projects/Agents/Open-WebUI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Open-WebUI"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -55,7 +70,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Chainlit",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,7 +94,8 @@
               "title": "书签"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -188,9 +204,12 @@
       "bases:新建数据库": false
     }
   },
-  "active": "fe3e2563b8d6b439",
+  "active": "9d72358243761e66",
   "lastOpenFiles": [
+    "00-Home/000-AI-Index.md",
     "01-Daily-Digest/2026/2026-12/2026-12-10-AI-Digest.md",
+    "03-Tools-and-Projects/Agents/Agent-Desktop.md",
+    "01-Daily-Digest/2026/2026-12/2026-12-15-AI-Digest.md",
     "01-Daily-Digest/2026/2026-12/2026-12-11-AI-Digest.md",
     "01-Daily-Digest/2026/2026-12/2026-12-09-AI-Digest.md",
     "04-Engineering-Practices/云原生分布式大模型推理路由与 PD 分离架构：基于 CNCF llm-d 与 vLLM 的 EPP 前缀缓存亲和与 NIXL RDMA 传输实战.md",
@@ -213,9 +232,6 @@
     "03-Tools-and-Projects/Agents/Headroom.md",
     "03-Tools-and-Projects/Inference/Bifrost.md",
     "01-Daily-Digest/2026/2026-12/2026-12-01-AI-Digest.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-30-AI-Digest.md",
-    "01-Daily-Digest/2026/2026-11/2026-11-27-AI-Digest.md",
-    "04-Engineering-Practices/无视觉高确定性桌面智能体架构：基于 Vercel Agent-Desktop 的 OS 无障碍树解析、Ref 快照契约与 Stale-Ref 防错实战.md",
     "未命名.canvas",
     "03-Tools-and-Projects/Evaluation-and-Ops",
     "03-Tools-and-Projects/RAG-and-Data",
